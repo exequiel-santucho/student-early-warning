@@ -3,7 +3,7 @@
 Predecir, **al terminar la semana 8 de un curso**, qué alumnos tienen más probabilidad de **desaprobar o abandonar**,
 para que los tutores puedan contactarlos cuando todavía hay tiempo de ayudarlos.
 
-Proyecto Midterm de [Machine Learning Zoomcamp 2026](https://github.com/DataTalksClub/machine-learning-zoomcamp).
+Proyecto Capstone 1 de [Machine Learning Zoomcamp 2026](https://github.com/DataTalksClub/machine-learning-zoomcamp).
 English version: [README.md](README.md).
 
 ## Problema

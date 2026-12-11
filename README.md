@@ -3,7 +3,7 @@
 Predict, **after the first 8 weeks of a course**, which students are likely to **fail or withdraw**, so that
 tutors can reach out while there is still time to help.
 
-Midterm project for [Machine Learning Zoomcamp 2026](https://github.com/DataTalksClub/machine-learning-zoomcamp).
+Capstone 1 project for [Machine Learning Zoomcamp 2026](https://github.com/DataTalksClub/machine-learning-zoomcamp).
 Versión en español: [README.es.md](README.es.md).
 
 ## Problem
